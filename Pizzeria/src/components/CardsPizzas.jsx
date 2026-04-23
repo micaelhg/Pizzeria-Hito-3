@@ -5,14 +5,13 @@ export const CardsPizzas = () => {
   const allCards = dbPizzas.map((pizza) => (
     <CardPizza
       key={pizza.id}
-      nombre={pizza.nombre}
-      precio={pizza.precio}
-      ingredientes={pizza.ingredientes}
+      nombre={pizza.name}
+      precio={pizza.price}
+      ingredientes={pizza.ingredients}
       img_url={pizza.img}
     />
   ));
 
   return <>{allCards}</>;
 };
-
 

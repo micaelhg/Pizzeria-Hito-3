@@ -12,13 +12,13 @@ function App() {
   return (
     <>
       <div>
-        <NavBar></NavBar>
+        <p>ds</p>
+ {/*        <NavBar></NavBar>
         <Login></Login>
-        {/*     <Register></Register>
+        <Register></Register> */}
          <Home></Home>
- */}{" "}
-        <Footer></Footer>
-      </div>
+{/*         <Footer></Footer>
+ */}      </div>
     </>
   );
 }

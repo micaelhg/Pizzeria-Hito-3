@@ -1,13 +1,25 @@
 import Header from "./Header";
-import { CardsPizzas } from "./CardsPizzas";
+import CardPizza from "./CardPizza";
+import { pizzas } from "../utils/pizzas";
 
 function Home() {
+  const allCards = pizzas.map((pizza) => (
+    <CardPizza
+      key={pizza.id}
+      nombre={pizza.name}
+      precio={pizza.price}
+      ingredientes={pizza.ingredients}
+      img_url={pizza.img}
+    />
+  ));
+
   return (
     <>
       <div>
         <Header></Header>
         <div className="m-5 d-flex flex-wrap justify-content-center gap-5">
-          <CardsPizzas></CardsPizzas>
+
+          {allCards}
         </div>
       </div>
     </>
