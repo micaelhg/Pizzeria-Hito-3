@@ -16,8 +16,14 @@ const cardPizza = ({ nombre, precio, ingredientes, img_url }) => {
           <hr></hr>
           <div className="text-center">
             <p>Ingredientes:</p>
-            <p className="fs-6">🍕 {ingredientes.join(", ")}.</p>{" "}
-            {/*el metodo .join recorre el arreglo y pone el caracter "," */}
+            <div className="text-start">
+              {ingredientes.map((ingrediente, index) => (
+                <li key={index}>{ingrediente}</li>
+              ))}
+            </div>
+            
+
+
             <hr></hr>
             <Card.Title>Precio ${valorCL(precio)}</Card.Title>
             <div className="d-flex justify-content-between">

@@ -12,7 +12,6 @@ function App() {
   return (
     <>
       <div>
-        <p>ds</p>
  {/*        <NavBar></NavBar>
         <Login></Login>
         <Register></Register> */}

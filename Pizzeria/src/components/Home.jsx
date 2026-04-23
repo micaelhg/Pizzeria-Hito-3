@@ -5,6 +5,7 @@ import { pizzas } from "../utils/pizzas";
 function Home() {
   const allCards = pizzas.map((pizza) => (
     <CardPizza
+    //Estas son las props que le pasamos a CardPizza.jsx para que se rendericen en cada card, el metodo .map recorre el arreglo pizzas y por cada pizza crea una card con sus respectivas props
       key={pizza.id}
       nombre={pizza.name}
       precio={pizza.price}
