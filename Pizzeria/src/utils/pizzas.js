@@ -63,7 +63,7 @@ export const pizzaCart = [
     name: "española",
     price: 7250,
     count: 1,
-    name: "española",
+    img: "/img/española.png",
   },
   {
     id: "P003",

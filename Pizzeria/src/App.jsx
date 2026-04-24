@@ -6,18 +6,20 @@ import Home from "./components/Home"
 import Footer from "./components/Footer";
 import Register from "./components/Register";
 import Login from "./components/Login";
+import Cart from "./components/Cart";
 
 
 function App() {
   return (
     <>
       <div>
- {/*        <NavBar></NavBar>
+  {/*       <NavBar></NavBar>
         <Login></Login>
-        <Register></Register> */}
-         <Home></Home>
-{/*         <Footer></Footer>
- */}      </div>
+        <Register></Register>
+         <Home></Home> */}
+         <Cart></Cart>
+         <Footer></Footer>
+      </div>
     </>
   );
 }
